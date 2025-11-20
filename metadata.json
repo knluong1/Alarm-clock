@@ -1,0 +1,7 @@
+{
+  "name": "ClockWatcher Alarm",
+  "description": "A relentless alarm that forces you to find and photograph a real clock to turn it off.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
